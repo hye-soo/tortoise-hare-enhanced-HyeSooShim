@@ -142,9 +142,10 @@ function showResult() {
   } else {
     messageEl.textContent = "Race is still going on!";
   }
+  // update scoreboard
+  tScoreEl.textContent = tortoiseWins;
+  hScoreEl.textContent = hareWins;
 }
-
-//ScoreBoard Feature
 
 //initial render of the empty track
 renderTrack();
