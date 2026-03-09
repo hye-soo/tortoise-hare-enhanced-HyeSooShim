@@ -140,5 +140,7 @@ function showResult() {
   }
 }
 
+//ScoreBoard Feature
+
 //initial render of the empty track
 renderTrack();
