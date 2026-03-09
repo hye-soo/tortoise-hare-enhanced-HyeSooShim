@@ -137,8 +137,10 @@ function showResult() {
     messageEl.textContent = "It's a TIE!!!";
   } else if (tortoisePosition >= TRACK_LENGTH) {
     messageEl.textContent = "Tortoise Wins!!!";
+    tortoiseWins++;
   } else if (harePosition >= TRACK_LENGTH) {
     messageEl.textContent = "Hare Wins!!!";
+    hareWins++;
   } else {
     messageEl.textContent = "Race is still going on!";
   }
