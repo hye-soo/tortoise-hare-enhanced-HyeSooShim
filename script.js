@@ -14,7 +14,11 @@ const startBtn = document.getElementById("startBtn");
 const messageEl = document.getElementById("message");
 const trackEl = document.getElementById("track");
 const log = document.getElementById("log");
+let tortoiseWins = 0;
+let hareWins = 0;
 
+const tScoreEl = document.getElementById("tScore");
+const hScoreEl = document.getElementById("hScore");
 let tortoisePosition = 1;
 let harePosition = 1;
 let raceIntervalId = null;
